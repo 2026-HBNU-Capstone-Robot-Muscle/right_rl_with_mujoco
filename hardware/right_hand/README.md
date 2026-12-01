@@ -7,6 +7,9 @@
 | 가로 → 같은 G 유지 | `run_current_horizontal.cmd` |
 | 세로 → 같은 G 유지 | `run_current_vertical.cmd` |
 | A 가로 / B 세로 선택 반복 | `run_current_keyboard.cmd` |
+| A/B 선택 및 부분 토크 자동 복구 시험 | `run_current_keyboard_auto_recovery.cmd` |
+
+자동 복구판은 일부 모터의 토크가 꺼지거나 통신 감시가 만료되면 전체 상태를 확인하고, 중단 직전 목표로 복귀한 뒤 다음 단계부터 재개한다. 새 실행에서 복구는 한 번만 시도한다. 부분 토크 복구는 장치를 연결하지 않은 시험에서 검증했다. 사전 점검은 `run_current_keyboard_auto_recovery.cmd --check`로 실행한다.
 
 새cmd는 `.runtime` 외에 `.venv`와 PATH의 Python도 사용할 수 있다. 미들웨어에도 단독과 같은 선택 속도(허용 구간 최대6틱)를 연결했다. 준비/가로 최종 받침2틱은 유지한다. 배속·READ 지연 복구·순차 파지의 실제 ROS/양손 검증은 남아 있다. 원본267개는 보존했다.
 

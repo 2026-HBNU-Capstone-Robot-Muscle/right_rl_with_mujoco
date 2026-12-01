@@ -1,5 +1,11 @@
 # 오른손 실물 후속 개발 작업 — 2026-11-24
 
+## A/B 회전과 빠른 G 복귀
+
+`run_current_keyboard_fast_return_3x.cmd`를 실행한다. SPACE로 확정 파지 G를 준비하고, 유지 안내 뒤 A는 가로, B는 세로 회전을 선택한다. 가로 회전 후 G 복귀의 느린 이동 구간을 골라 가속했다. 진행 중 SPACE, Q, Esc는 중단과 토크 OFF 요청이다.
+
+장치 없는 사전 확인은 `run_current_keyboard_fast_return_3x.cmd --check`를 실행한다. 실제 실행에는 `requirements-leap.txt`의 Python 환경과 LEAP USB 어댑터가 필요하다. 이번 실행판으로 가로 회전 후 G 복귀와 정상 종료를 실물에서 확인했다.
+
 팀 `right_rl_with_mujoco`를 출발점으로 수정·확장한 코드, 정책·학습 결과, 모델, 실험 기록과 인계 자료다. 현재 실물 제어는 저장된 관절 경로 재생이다. 과거 SAC 추가 학습 자료는 보존하지만 현재 실행을 실시간 SAC 제어로 설명하지 않는다.
 
 | 용도 | 실행파일 | 안내 |
